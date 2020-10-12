@@ -1,6 +1,3 @@
-Welcome to the EclipseTracker wiki!
-
-# Target
 ## General
 Desde un principio hemos querido desarrollar este proyecto para que sea facilmente escalable. Es por ello por lo que incluimos la siguiente estructura general
 
