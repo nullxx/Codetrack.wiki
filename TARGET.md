@@ -34,3 +34,5 @@ Recibe la información del cliente
     - [ ] Rutas para perfil (edición, privacidad, etc)
 - Dashboard (React)
    - [ ] *
+- Elastic search (o alternativas)
+   - [ ] Consutar
