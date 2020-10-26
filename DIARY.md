@@ -10,4 +10,4 @@ El proyecto se constituye de los `router`, los `controllers` y las `librerías`.
 Para almacenar todos los secrets e información no-publica he creado un archivo `.env` que almacenará toda esta información y nunca será subida a ningun repositorio porque siempre deberá estar ignorada por git. Para definir tu propio `.env` mira el ejemplo de `.env.example`
 
 Comits asociados:
-* General server structure ([c039b4e399fd413995bf42ac4a8c24106c18c837](../../commit/c039b4e399fd413995bf42ac4a8c24106c18c837))
+* General server structure ([c039b4e399fd413995bf42ac4a8c24106c18c837](../commit/c039b4e399fd413995bf42ac4a8c24106c18c837))
