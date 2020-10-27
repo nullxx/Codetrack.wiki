@@ -11,3 +11,12 @@ Para almacenar todos los secrets e información no-publica he creado un archivo 
 
 Comits asociados:
 * General server structure ([c039b4e399fd413995bf42ac4a8c24106c18c837](../commit/c039b4e399fd413995bf42ac4a8c24106c18c837))
+
+# 26/10/2020 - Test
+Hoy he creado unos pocos test, creado su entorno y actualizado las acciones de github para que me corra los test cada vez que se haga push.
+Los test son muy importantes.
+
+Comits asociados:
+* auth.utils.test ([6dedbf85a3b32c6e1bd60c3aa8e690c2ea423e8a](../commit/6dedbf85a3b32c6e1bd60c3aa8e690c2ea423e8a))
+* Test file.utils.test ([85e75897049eff24e49bad047ca6b7bf6e3881f5](../commit/85e75897049eff24e49bad047ca6b7bf6e3881f5))
+* Github actions ([f9c317ac6ed8da93974382218b6b383e0f9e4720](../commit/f9c317ac6ed8da93974382218b6b383e0f9e4720))
