@@ -27,6 +27,7 @@ Recolecta información de todo tipo.
 
 ### SERVIDOR (Localizado en UD - nodejs - SQL)
 Recibe la información del cliente
+- [x] Testing
 - Express (http routing)
     - [ ] Authorization (Bearer token)(dashboard para admin o cliente para usuario)
     - [ ] Rutas recibir datos del cliente
