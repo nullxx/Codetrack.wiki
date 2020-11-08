@@ -20,3 +20,9 @@ Comits asociados:
 * auth.utils.test ([6dedbf85a3b32c6e1bd60c3aa8e690c2ea423e8a](../commit/6dedbf85a3b32c6e1bd60c3aa8e690c2ea423e8a))
 * Test file.utils.test ([85e75897049eff24e49bad047ca6b7bf6e3881f5](../commit/85e75897049eff24e49bad047ca6b7bf6e3881f5))
 * Github actions ([f9c317ac6ed8da93974382218b6b383e0f9e4720](../commit/f9c317ac6ed8da93974382218b6b383e0f9e4720))
+
+# File uploads
+Almacenamiento entre la base de datos y el file system. El archivo se guarda en el sistema de archivos y esta información se guarda en la base de datos.
+
+# Validation
+Para tener un mejor control de la información para la REST API he usado un modulo `express-validator` para validar todos los inputs de esta.
