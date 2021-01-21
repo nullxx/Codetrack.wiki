@@ -16,8 +16,8 @@ Con el objetivo de entender estos roles podemos poner como ejemplo una universid
 ### CLIENTE (EXTENSION ECLIPSE - JAVA)
 Recolecta información de todo tipo.
 - Stático
-    - [ ] Detalles de cada proyecto en el que se trabaja (nombre, lenguaje, etc) (?).
-    - [ ] Lista de dependencias externas (quizás mejor analizarlo en el servidor).
+    - [x] Detalles de cada proyecto en el que se trabaja (nombre, lenguaje, etc) (?).
+    - [ ] ~~Lista de dependencias externas (quizás mejor analizarlo en el servidor)~~
 - Eventos
     - [ ] Teclas pulsadas.
     - [ ] Cambio de archivos.
@@ -29,10 +29,10 @@ Recolecta información de todo tipo.
 Recibe la información del cliente
 - [x] Testing
 - Express (http routing)
-    - [ ] Authorization (Bearer token)(dashboard para admin o cliente para usuario)
-    - [ ] Rutas recibir datos del cliente
+    - [x] Authorization (Bearer token)(dashboard para admin o cliente para usuario)
+    - [x] Rutas recibir datos del cliente
     - [ ] Rutas para procesar datos (estadísticas).
-    - [ ] Rutas para perfil (edición, privacidad, etc)
+    - [x] Rutas para perfil (edición, privacidad, etc)
 - Dashboard (React)
    - [ ] *
 - Elastic search (o alternativas)
